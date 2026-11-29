@@ -1,0 +1,61 @@
+{
+  "Records": [
+    {
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "resources": [
+        {
+          "type": "AWS::S3::Object",
+          "ARN": "arn:aws:s3:::logs-bucket/2026/11/app.log"
+        }
+      ]
+    },
+    {
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "GetObject",
+      "resources": [
+        {
+          "type": "AWS::S3::Object",
+          "ARN": "arn:aws:s3:::logs-bucket/2026/11/app.log"
+        }
+      ]
+    },
+    {
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "PutObject",
+      "resources": [
+        {
+          "type": "AWS::S3::Object",
+          "ARN": "arn:aws:s3:::logs-bucket/2026/11/app.log"
+        }
+      ]
+    },
+    {
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "GetItem",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:123456789012:table/Orders"
+        }
+      ]
+    },
+    {
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "PutItem",
+      "resources": [
+        {
+          "ARN": "arn:aws:dynamodb:us-east-1:123456789012:table/Orders"
+        }
+      ]
+    },
+    {
+      "eventSource": "monitoring.amazonaws.com",
+      "eventName": "PutMetricData"
+    },
+    {
+      "eventSource": "sts.amazonaws.com",
+      "eventName": "GetCallerIdentity",
+      "errorCode": "AccessDenied"
+    }
+  ]
+}
